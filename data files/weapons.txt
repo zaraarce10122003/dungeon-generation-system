@@ -1,0 +1,10 @@
+Longsword
+Short sword
+Broadsword
+Rapier
+Katana
+Scimitar
+Falchion
+Claymore
+Mace
+Warhammer

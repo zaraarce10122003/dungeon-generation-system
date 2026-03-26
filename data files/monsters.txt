@@ -1,0 +1,10 @@
+Dragon
+Hydra
+Griffin
+Phoenix
+Basilisk
+Chimera
+Vampire
+Zombie
+Ghost
+Lich
